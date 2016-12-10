@@ -6,46 +6,44 @@ use warnings;
 while (<>) {
     chomp;
 
-    my $read_marker = 0;
+    my $length = 0;
+    my $decompressed = '';
 
-    my $chars_to_read = 0;
-    my $times_to_repeat = 0;
+    my @chars = split '';
 
-    my $output = '';
-    my $buffer = '';
-    my $marker = '';
+    my $i = 0;
+    my $input_length = scalar @chars;
 
-    for my $char (split '') {
-        if (!$read_marker && !$chars_to_read && $char eq '(') {
-            $marker .= $char;
-            $read_marker = 1;
+    while ($i < $input_length) {
+
+        my $char = $chars[$i];
+        if ($char ge 'A' && $char le 'Z') {
+            $decompressed .= $char;
+            $length += 1;
         }
-        elsif ($read_marker && $char eq ')') {
-            $marker .= $char;
-            ($chars_to_read, $times_to_repeat) = /\((\d+)x(\d+)\)/;
-            $read_marker = 0;
-        }
-        elsif ($read_marker) {
-            $marker .= $char;
-        }
-        else {
-            if ($chars_to_read) {
-                $buffer .= $char;
-                $chars_to_read--;
-                if (!$chars_to_read) {
-                    for my $i (1 .. $times_to_repeat) {
-                        $output .= $buffer;
-                    }
-                    $buffer = '';
-                    $times_to_repeat = 0;
-                    $read_marker = 0;
-                }
+        elsif ($char eq '(') {
+
+            my $marker = '';
+            until( $chars[++$i] eq ')') {
+                $marker .= $chars[$i];
             }
-            else {
-                $output .= $char;
+            my ($x, $y) = split 'x', $marker;
+
+            # print $marker, "\t", $x, "\t", $y, "\n";
+            
+            my $repeating = '';
+            for my $j (1 .. $x) {
+                $repeating .= $chars[$i + $j];
             }
+            $decompressed .= ($repeating x $y);
+          
+            $length += ($x * $y);
+            $i += $x;
+
         }
+        $i++;
+
     }
 
-    print length($output), "\n";
+    print $_, "\n", $decompressed, "\t", $length, "\n";
 }
