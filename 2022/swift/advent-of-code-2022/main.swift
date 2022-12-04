@@ -7,5 +7,11 @@
 
 import Foundation
 
-print("Hello, World!")
+var day: Challenge
+
+print("Day 05")
+day = Day05()
+day.part1()
+day.part2()
+print()
 

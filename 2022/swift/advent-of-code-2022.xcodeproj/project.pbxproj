@@ -8,6 +8,17 @@
 
 /* Begin PBXBuildFile section */
 		6F108765293921A100F7BE44 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F108764293921A000F7BE44 /* main.swift */; };
+		6F10876C2939221400F7BE44 /* challenge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F10876B2939221400F7BE44 /* challenge.swift */; };
+		6F10876E2939227000F7BE44 /* day01-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F10876D2939227000F7BE44 /* day01-input.swift */; };
+		6F108770293922BF00F7BE44 /* day01.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F10876F293922BF00F7BE44 /* day01.swift */; };
+		6F5DF62D293C66290058E183 /* day05-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F5DF62C293C66290058E183 /* day05-input.swift */; };
+		6F5DF62F293C66360058E183 /* day05.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F5DF62E293C66360058E183 /* day05.swift */; };
+		6F667039293B7032000D47E8 /* day03-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F667038293B7032000D47E8 /* day03-input.swift */; };
+		6F66703B293B7046000D47E8 /* day03.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F66703A293B7046000D47E8 /* day03.swift */; };
+		6F66703D293B7A4B000D47E8 /* day04-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F66703C293B7A4B000D47E8 /* day04-input.swift */; };
+		6F66703F293B7A57000D47E8 /* day04.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F66703E293B7A57000D47E8 /* day04.swift */; };
+		6F8960262939BD0E0061AD65 /* day02-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F8960252939BD0E0061AD65 /* day02-input.swift */; };
+		6F8960282939BD390061AD65 /* day02.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F8960272939BD390061AD65 /* day02.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -25,6 +36,17 @@
 /* Begin PBXFileReference section */
 		6F108761293921A000F7BE44 /* advent-of-code-2022 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "advent-of-code-2022"; sourceTree = BUILT_PRODUCTS_DIR; };
 		6F108764293921A000F7BE44 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		6F10876B2939221400F7BE44 /* challenge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = challenge.swift; sourceTree = "<group>"; };
+		6F10876D2939227000F7BE44 /* day01-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day01-input.swift"; sourceTree = "<group>"; };
+		6F10876F293922BF00F7BE44 /* day01.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day01.swift; sourceTree = "<group>"; };
+		6F5DF62C293C66290058E183 /* day05-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day05-input.swift"; sourceTree = "<group>"; };
+		6F5DF62E293C66360058E183 /* day05.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day05.swift; sourceTree = "<group>"; };
+		6F667038293B7032000D47E8 /* day03-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day03-input.swift"; sourceTree = "<group>"; };
+		6F66703A293B7046000D47E8 /* day03.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day03.swift; sourceTree = "<group>"; };
+		6F66703C293B7A4B000D47E8 /* day04-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day04-input.swift"; sourceTree = "<group>"; };
+		6F66703E293B7A57000D47E8 /* day04.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day04.swift; sourceTree = "<group>"; };
+		6F8960252939BD0E0061AD65 /* day02-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day02-input.swift"; sourceTree = "<group>"; };
+		6F8960272939BD390061AD65 /* day02.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day02.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -58,6 +80,17 @@
 			isa = PBXGroup;
 			children = (
 				6F108764293921A000F7BE44 /* main.swift */,
+				6F10876B2939221400F7BE44 /* challenge.swift */,
+				6F10876D2939227000F7BE44 /* day01-input.swift */,
+				6F8960252939BD0E0061AD65 /* day02-input.swift */,
+				6F667038293B7032000D47E8 /* day03-input.swift */,
+				6F66703C293B7A4B000D47E8 /* day04-input.swift */,
+				6F5DF62C293C66290058E183 /* day05-input.swift */,
+				6F10876F293922BF00F7BE44 /* day01.swift */,
+				6F8960272939BD390061AD65 /* day02.swift */,
+				6F66703A293B7046000D47E8 /* day03.swift */,
+				6F66703E293B7A57000D47E8 /* day04.swift */,
+				6F5DF62E293C66360058E183 /* day05.swift */,
 			);
 			path = "advent-of-code-2022";
 			sourceTree = "<group>";
@@ -121,6 +154,17 @@
 			buildActionMask = 2147483647;
 			files = (
 				6F108765293921A100F7BE44 /* main.swift in Sources */,
+				6F8960262939BD0E0061AD65 /* day02-input.swift in Sources */,
+				6F66703D293B7A4B000D47E8 /* day04-input.swift in Sources */,
+				6F8960282939BD390061AD65 /* day02.swift in Sources */,
+				6F108770293922BF00F7BE44 /* day01.swift in Sources */,
+				6F5DF62F293C66360058E183 /* day05.swift in Sources */,
+				6F10876E2939227000F7BE44 /* day01-input.swift in Sources */,
+				6F667039293B7032000D47E8 /* day03-input.swift in Sources */,
+				6F5DF62D293C66290058E183 /* day05-input.swift in Sources */,
+				6F10876C2939221400F7BE44 /* challenge.swift in Sources */,
+				6F66703F293B7A57000D47E8 /* day04.swift in Sources */,
+				6F66703B293B7046000D47E8 /* day03.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
