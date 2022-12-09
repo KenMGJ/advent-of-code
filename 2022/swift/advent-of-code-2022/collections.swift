@@ -75,6 +75,22 @@ struct Point {
     var x: Int
     var y: Int
 
+    mutating func down(_ units: Int) {
+        y -= units
+    }
+    
+    mutating func left(_ units: Int) {
+        x -= units
+    }
+    
+    mutating func right(_ units: Int) {
+        x += units
+    }
+    
+    mutating func up(_ units: Int) {
+        y += units
+    }
+    
     func distance(_ other: Point) -> Double {
         return sqrt(pow(Double(other.x - x), 2) + pow(Double(other.y - y), 2))
     }
@@ -84,16 +100,63 @@ struct Point {
     }
 }
 
+extension Point: Hashable {
+    static func == (lhs: Point, rhs: Point) -> Bool {
+        return lhs.x == rhs.x && lhs.y == rhs.y
+    }
+
+    func hash(into hasher: inout Hasher) {
+        hasher.combine(x)
+        hasher.combine(y)
+    }
+}
+
 struct Point3D {
     var x: Int
     var y: Int
     var z: Int
 
+    mutating func down(_ units: Int) {
+        y -= units
+    }
+    
+    mutating func back(_ units: Int) {
+        z -= units
+    }
+    
+    mutating func left(_ units: Int) {
+        x -= units
+    }
+    
+    mutating func out(_ units: Int) {
+        z += units
+    }
+    
+    mutating func right(_ units: Int) {
+        x += units
+    }
+    
+    mutating func up(_ units: Int) {
+        y += units
+    }
+    
     func distance(_ other: Point3D) -> Double {
         return sqrt(pow(Double(other.x - x), 2) + pow(Double(other.y - y), 2) + pow(Double(other.z - z), 2))
     }
 
     func manhattanDistance(_ other: Point3D) -> Int {
         return abs(other.x - x) + abs(other.y - y) + abs(other.z - z)
+    }
+}
+
+extension Point3D: Hashable {
+    static func == (lhs: Point3D, rhs: Point3D) -> Bool {
+        return lhs.x == rhs.x && lhs.y == rhs.y && lhs.z == rhs.z
+    }
+
+    func hash(into hasher: inout Hasher) {
+        hasher.combine(x)
+        hasher.combine(y)
+        hasher.combine(z)
     }
 }

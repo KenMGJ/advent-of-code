@@ -9,9 +9,8 @@ import Foundation
 
 var day: Challenge
 
-print("Day 09")
-day = Day09()
+print("Day 10")
+day = Day10()
 day.part1()
 day.part2()
 print()
-
