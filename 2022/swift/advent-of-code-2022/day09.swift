@@ -29,13 +29,13 @@ class Day09: Challenge {
             for _ in 1...count {
                 switch dir {
                 case "D":
-                    head.down(1)
+                    head = head.down(1)
                 case "L":
-                    head.left(1)
+                    head = head.left(1)
                 case "R":
-                    head.right(1)
+                    head = head.right(1)
                 case "U":
-                    head.up(1)
+                    head = head.up(1)
                 default:
                     break
                 }
@@ -59,30 +59,30 @@ class Day09: Challenge {
         
         if k0.x == k1.x && abs(k0.y - k1.y) == 2 {
             if k0.y > k1.y {
-                k1.up(1)
+                k1 = k1.up(1)
             } else {
-                k1.down(1)
+                k1 = k1.down(1)
             }
         } else if abs(k0.x - k1.x) == 2 && k0.y == k1.y {
             if k0.x > k1.x {
-                k1.right(1)
+                k1 = k1.right(1)
             } else {
-                k1.left(1)
+                k1 = k1.left(1)
             }
         } else if k0.x != k1.x && k0.y != k1.y && (abs(k0.x - k1.x) > 1 || abs(k0.y - k1.y) > 1) {
             if k0.x > k1.x {
-                k1.right(1)
+                k1 = k1.right(1)
                 if k0.y > k1.y {
-                    k1.up(1)
+                    k1 = k1.up(1)
                 } else {
-                    k1.down(1)
+                    k1 = k1.down(1)
                 }
             } else {
-                k1.left(1)
+                k1 = k1.left(1)
                 if k0.y > k1.y {
-                    k1.up(1)
+                    k1 = k1.up(1)
                 } else {
-                    k1.down(1)
+                    k1 = k1.down(1)
                 }
             }
         }
@@ -115,13 +115,13 @@ class Day09: Challenge {
             for _ in 1...count {
                 switch dir {
                 case "D":
-                    head.down(1)
+                    head = head.down(1)
                 case "L":
-                    head.left(1)
+                    head = head.left(1)
                 case "R":
-                    head.right(1)
+                    head = head.right(1)
                 case "U":
-                    head.up(1)
+                    head = head.up(1)
                 default:
                     break
                 }

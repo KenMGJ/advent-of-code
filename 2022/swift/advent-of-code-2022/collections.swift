@@ -11,11 +11,13 @@ protocol Stack {
     associatedtype T
 
     var count: Int { get }
+    var isEmpty: Bool { get }
+    var isNotEmpty: Bool { get }
     var peek: T? { get }
 
-    mutating func pop() -> T
-    mutating func push(_ item: T)
-    mutating func reverse()
+    func pop() -> T
+    func push(_ item: T)
+    func reverse()
 }
 
 protocol Queue {
@@ -23,14 +25,16 @@ protocol Queue {
 
     var count: Int { get }
     var head: T? { get }
+    var isEmpty: Bool { get }
+    var isNotEmpty: Bool { get }
     var tail: T? { get }
 
-    mutating func dequeue() -> T
-    mutating func enqueue(_ item: T)
-    mutating func reverse()
+    func dequeue() -> T
+    func enqueue(_ item: T)
+    func reverse()
 }
 
-struct Dequeue<T>: Stack, Queue {
+class Dequeue<T>: Stack, Queue {
 
     var items: [T] = []
 
@@ -42,6 +46,14 @@ struct Dequeue<T>: Stack, Queue {
         return items.first
     }
 
+    var isEmpty: Bool {
+        return items.count == 0
+    }
+
+    var isNotEmpty: Bool {
+        return items.count > 0
+    }
+
     var peek: T? {
         return items.last
     }
@@ -50,45 +62,50 @@ struct Dequeue<T>: Stack, Queue {
         return items.last
     }
 
-    mutating func dequeue() -> T {
+    func dequeue() -> T {
         items.removeFirst()
     }
 
-    mutating func enqueue(_ item: T) {
+    func enqueue(_ item: T) {
         items.append(item)
     }
 
-    mutating func pop() -> T {
+    func pop() -> T {
         items.removeLast()
     }
 
-    mutating func push(_ item: T) {
+    func push(_ item: T) {
         items.append(item)
     }
 
-    mutating func reverse() {
+    func reverse() {
         items.reverse()
     }
 }
 
-struct Point {
+class Point {
     var x: Int
     var y: Int
 
-    mutating func down(_ units: Int) {
-        y -= units
+    init(x: Int, y: Int) {
+        self.x = x
+        self.y = y
+    }
+
+    func down(_ units: Int) -> Point {
+        return Point(x: x, y: y - units)
     }
     
-    mutating func left(_ units: Int) {
-        x -= units
+    func left(_ units: Int) -> Point {
+        return Point(x: x - units, y: y)
     }
     
-    mutating func right(_ units: Int) {
-        x += units
+    func right(_ units: Int) -> Point {
+        return Point(x: x + units, y: y)
     }
     
-    mutating func up(_ units: Int) {
-        y += units
+    func up(_ units: Int) -> Point {
+        return Point(x: x, y: y + units)
     }
     
     func distance(_ other: Point) -> Double {
@@ -97,6 +114,12 @@ struct Point {
 
     func manhattanDistance(_ other: Point) -> Int {
         return abs(other.x - x) + abs(other.y - y)
+    }
+}
+
+extension Point: CustomStringConvertible {
+    public var description: String {
+        return "(\(x),\(y))"
     }
 }
 
@@ -111,32 +134,38 @@ extension Point: Hashable {
     }
 }
 
-struct Point3D {
+class Point3D {
     var x: Int
     var y: Int
     var z: Int
 
-    mutating func down(_ units: Int) {
+    init(x: Int, y: Int, z: Int) {
+        self.x = x
+        self.y = y
+        self.z = z
+    }
+
+    func down(_ units: Int) {
         y -= units
     }
     
-    mutating func back(_ units: Int) {
+    func back(_ units: Int) {
         z -= units
     }
     
-    mutating func left(_ units: Int) {
+    func left(_ units: Int) {
         x -= units
     }
     
-    mutating func out(_ units: Int) {
+    func out(_ units: Int) {
         z += units
     }
     
-    mutating func right(_ units: Int) {
+    func right(_ units: Int) {
         x += units
     }
     
-    mutating func up(_ units: Int) {
+    func up(_ units: Int) {
         y += units
     }
     
@@ -146,6 +175,12 @@ struct Point3D {
 
     func manhattanDistance(_ other: Point3D) -> Int {
         return abs(other.x - x) + abs(other.y - y) + abs(other.z - z)
+    }
+}
+
+extension Point3D: CustomStringConvertible {
+    public var description: String {
+        return "(\(x),\(y),\(z)"
     }
 }
 
