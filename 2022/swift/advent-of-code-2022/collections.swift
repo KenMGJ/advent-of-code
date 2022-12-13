@@ -195,3 +195,8 @@ extension Point3D: Hashable {
         hasher.combine(z)
     }
 }
+
+struct Pair<T> {
+    var left: T
+    var right: T
+}
