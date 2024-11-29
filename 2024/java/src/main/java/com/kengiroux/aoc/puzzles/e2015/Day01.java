@@ -1,16 +1,59 @@
 package com.kengiroux.aoc.puzzles.e2015;
 
 import com.kengiroux.aoc.puzzles.Puzzle;
+import com.kengiroux.aoc.puzzles.PuzzleDate;
+import com.kengiroux.aoc.puzzles.PuzzleDay;
+import com.kengiroux.aoc.puzzles.PuzzleYear;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
-public class Day01 implements Puzzle {
+import java.lang.invoke.MethodHandles;
+import java.util.List;
 
-    @Override
-    public String part1() {
-        return "";
+public class Day01 extends Puzzle {
+
+    private static final Logger LOGGER = LogManager.getLogger(MethodHandles.lookup().lookupClass());
+
+    private static final PuzzleDate DATE = new PuzzleDate(PuzzleYear.YEAR_2015, PuzzleDay.DAY_01);
+
+    public Day01() {
+        super(DATE);
     }
 
     @Override
-    public String part2() {
-        return "";
+    public String part1(final List<String> lines) {
+
+        int floor = 0;
+        for (String line : lines) {
+            for (char c : line.toCharArray()) {
+                switch (c) {
+                    case '(' -> floor++;
+                    case ')' -> floor--;
+                }
+            }
+        }
+
+        return String.valueOf(floor);
+    }
+
+    @Override
+    public String part2(final List<String> lines) {
+
+        int floor = 0;
+        int count = 0;
+        for (String line : lines) {
+            for (char c : line.toCharArray()) {
+                count++;
+                switch (c) {
+                    case '(' -> floor++;
+                    case ')' -> floor--;
+                }
+                if (floor == -1) {
+                    break;
+                }
+            }
+        }
+
+        return String.valueOf(count);
     }
 }
