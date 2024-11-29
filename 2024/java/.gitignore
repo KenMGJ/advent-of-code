@@ -31,3 +31,6 @@ build
 
 # Ignore IntelliJ directory
 .idea
+
+# Downloaded input files
+input
