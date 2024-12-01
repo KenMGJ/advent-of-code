@@ -1,5 +1,6 @@
 package com.kengiroux.aoc.puzzles.event2015;
 
+import com.kengiroux.aoc.inputs.PuzzleInput;
 import com.kengiroux.aoc.puzzles.Puzzle;
 import com.kengiroux.aoc.puzzles.PuzzleDate;
 import com.kengiroux.aoc.puzzles.PuzzleDay;
@@ -21,7 +22,8 @@ public class E2015D02 extends Puzzle {
     }
 
     @Override
-    protected String part1(List<String> lines) {
+    protected String part1(final PuzzleInput input) {
+        final List<String> lines = input.lines();
 
         int total = 0;
 
@@ -40,7 +42,9 @@ public class E2015D02 extends Puzzle {
     }
 
     @Override
-    protected String part2(List<String> lines) {
+    protected String part2(final PuzzleInput input) {
+        final List<String> lines = input.lines();
+
         int total = 0;
 
         for (String line : lines) {
