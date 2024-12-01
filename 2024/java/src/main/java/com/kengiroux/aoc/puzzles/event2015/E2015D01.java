@@ -1,4 +1,4 @@
-package com.kengiroux.aoc.puzzles.e2015;
+package com.kengiroux.aoc.puzzles.event2015;
 
 import com.kengiroux.aoc.puzzles.Puzzle;
 import com.kengiroux.aoc.puzzles.PuzzleDate;
@@ -10,13 +10,13 @@ import org.apache.logging.log4j.Logger;
 import java.lang.invoke.MethodHandles;
 import java.util.List;
 
-public class Day01 extends Puzzle {
+public class E2015D01 extends Puzzle {
 
     private static final Logger LOGGER = LogManager.getLogger(MethodHandles.lookup().lookupClass());
 
-    private static final PuzzleDate DATE = new PuzzleDate(PuzzleYear.YEAR_2015, PuzzleDay.DAY_01);
+    public static final PuzzleDate DATE = new PuzzleDate(PuzzleYear.YEAR_2015, PuzzleDay.DAY_01);
 
-    public Day01() {
+    public E2015D01() {
         super(DATE);
     }
 

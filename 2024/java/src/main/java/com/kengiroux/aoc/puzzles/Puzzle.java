@@ -17,6 +17,8 @@ public abstract class Puzzle {
 
     private static final String BASE_DIR = "/Users/kgiroux/repos/advent-of-code-2024/input";
 
+    protected static final String NOT_IMPLEMENTED_ANSWER = String.valueOf(-1);
+
     public record Answer(String part1, String part2) { }
 
     private final PuzzleDate date;
