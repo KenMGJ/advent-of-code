@@ -50,6 +50,22 @@ public class PuzzleInput {
         return Collections.unmodifiableList(parsedLines);
     }
 
+    public List<int[]> linesOfInt() {
+
+        final List<int[]> parsedLines = new ArrayList<>(lines.size());
+
+        for (String line : lines) {
+            final String[] parsedLine = line.split(" ");
+            int[] parsedLineInt = new int[parsedLine.length];
+            for (int i = 0; i < parsedLine.length; i++) {
+                parsedLineInt[i] = Integer.parseInt(parsedLine[i]);
+            }
+            parsedLines.add(parsedLineInt);
+        }
+
+        return Collections.unmodifiableList(parsedLines);
+    }
+
     public List<int[]> linesOfInt(final Pattern pattern, final int groups) {
 
         final List<int[]> parsedLines = new ArrayList<>(lines.size());
