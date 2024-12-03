@@ -14,7 +14,7 @@ public class E2024D03Test {
     E2024D03 e2024D03 = new E2024D03();
 
     private static final String INPUT = """
-            """;
+            xmul(2,4)%&mul[3,7]!@^do_not_mul(5,5)+mul(32,64]then(mul(11,8)mul(8,5))""";
 
     @ParameterizedTest
     @MethodSource("testPart1Data")
@@ -24,9 +24,11 @@ public class E2024D03Test {
 
     private static Stream<Arguments> testPart1Data() {
         return Stream.of(
-                Arguments.of(INPUT, "-1")
+                Arguments.of(INPUT, "161")
         );
     }
+    private static final String INPUT_2 = """
+        xmul(2,4)&mul[3,7]!^don't()_mul(5,5)+mul(32,64](mul(11,8)undo()?mul(8,5))""";
 
     @ParameterizedTest
     @MethodSource("testPart2Data")
@@ -36,7 +38,7 @@ public class E2024D03Test {
 
     private static Stream<Arguments> testPart2Data() {
         return Stream.of(
-                Arguments.of(INPUT, "-1")
+                Arguments.of(INPUT_2, "48")
         );
     }
 }
