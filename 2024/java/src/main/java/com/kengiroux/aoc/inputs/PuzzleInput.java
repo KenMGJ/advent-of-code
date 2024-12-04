@@ -5,9 +5,7 @@ import org.apache.commons.io.FileUtils;
 import java.io.File;
 import java.io.IOException;
 import java.nio.charset.Charset;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
+import java.util.*;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
@@ -82,5 +80,22 @@ public class PuzzleInput {
         }
 
         return Collections.unmodifiableList(parsedLines);
+    }
+
+    public char[][] toCharArrayArray() {
+
+        char[][] chars = new char[lines.size()][lines.get(0).length()];
+
+        int i = 0;
+        for (String line : lines) {
+            chars[i] = line.toCharArray();
+            i++;
+        }
+
+        return chars;
+    }
+
+    public PositionMap toPositionMap() {
+        return PositionMap.fromChars(toCharArrayArray());
     }
 }
