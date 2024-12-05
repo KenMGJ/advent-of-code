@@ -30,6 +30,23 @@ public class PuzzleInput {
         return Collections.unmodifiableList(lines);
     }
 
+    public List<List<String>> linesWithParts() {
+        final List<List<String>> parts = new ArrayList<>();
+
+        List<String> part = new ArrayList<>();
+        for (var line : lines) {
+            if ("".equals(line)) {
+                parts.add(Collections.unmodifiableList(part));
+                part = new ArrayList<>();
+            } else {
+                part.add(line);
+            }
+        }
+        parts.add(Collections.unmodifiableList(part));
+
+        return parts;
+    }
+
     public List<String[]> lines(final Pattern pattern, final int groups) {
 
         final List<String[]> parsedLines = new ArrayList<>(lines.size());
