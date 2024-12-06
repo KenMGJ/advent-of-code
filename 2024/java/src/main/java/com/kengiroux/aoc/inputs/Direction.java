@@ -1,6 +1,6 @@
 package com.kengiroux.aoc.inputs;
 
-public enum PositionDirection {
+public enum Direction {
     UP_LEFT(-1, -1),
     UP(-1, 0),
     UP_RIGHT(-1, 1),
@@ -13,7 +13,7 @@ public enum PositionDirection {
     final int offsetRow;
     final int offsetCol;
 
-    PositionDirection(int offsetRow, int offsetCol) {
+    Direction(int offsetRow, int offsetCol) {
         this.offsetRow = offsetRow;
         this.offsetCol = offsetCol;
     }
@@ -24,5 +24,18 @@ public enum PositionDirection {
 
     public int offsetCol() {
         return offsetCol;
+    }
+
+    public Direction turnRight() {
+        return switch (this) {
+            case UP_LEFT -> UP_RIGHT;
+            case UP -> RIGHT;
+            case UP_RIGHT -> DOWN_RIGHT;
+            case RIGHT -> DOWN;
+            case DOWN_RIGHT -> DOWN_LEFT;
+            case DOWN -> LEFT;
+            case DOWN_LEFT -> UP_LEFT;
+            case LEFT -> UP;
+        };
     }
 }

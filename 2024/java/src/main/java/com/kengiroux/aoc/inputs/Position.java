@@ -5,7 +5,7 @@ import java.util.List;
 
 public record Position(int row, int col) {
 
-    public Position next(final PositionDirection direction) {
+    public Position next(final Direction direction) {
         return new Position(row + direction.offsetRow(), col + direction.offsetCol());
     }
 

@@ -1,7 +1,7 @@
 package com.kengiroux.aoc.puzzles.event2024;
 
 import com.kengiroux.aoc.inputs.Position;
-import com.kengiroux.aoc.inputs.PositionDirection;
+import com.kengiroux.aoc.inputs.Direction;
 import com.kengiroux.aoc.inputs.PositionMap;
 import com.kengiroux.aoc.inputs.PuzzleInput;
 import com.kengiroux.aoc.puzzles.Puzzle;
@@ -40,7 +40,7 @@ public class E2024D04 extends Puzzle {
 
                 final var pos = new Position(row, col);
 
-                for (var dir : PositionDirection.values()) {
+                for (var dir : Direction.values()) {
                     if (isXmasFound(map, pos, dir)) {
                         sum++;
                     }
@@ -54,7 +54,7 @@ public class E2024D04 extends Puzzle {
     private boolean isXmasFound(
             final Map<Position, String> map,
             final Position start,
-            final PositionDirection direction
+            final Direction direction
             ) {
 
         final String s0 = map.get(start);
@@ -98,16 +98,16 @@ public class E2024D04 extends Puzzle {
 
         final String s0 = map.get(start);
 
-        final Position p1 = start.next(PositionDirection.UP_LEFT);
+        final Position p1 = start.next(Direction.UP_LEFT);
         final String pos1 = map.get(p1);
 
-        final Position p2 = start.next(PositionDirection.DOWN_RIGHT);
+        final Position p2 = start.next(Direction.DOWN_RIGHT);
         final String pos2 = map.get(p2);
 
-        final Position p3 = start.next(PositionDirection.UP_RIGHT);
+        final Position p3 = start.next(Direction.UP_RIGHT);
         final String pos3 = map.get(p3);
 
-        final Position p4 = start.next(PositionDirection.DOWN_LEFT);
+        final Position p4 = start.next(Direction.DOWN_LEFT);
         final String pos4 = map.get(p4);
 
         return s0 != null && pos1 != null && pos2 != null && pos3 != null && pos4 != null

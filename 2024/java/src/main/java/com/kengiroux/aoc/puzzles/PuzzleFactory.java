@@ -16,7 +16,8 @@ public class PuzzleFactory {
             E2024D03.DATE, E2024D03.class,
             E2024D04.DATE, E2024D04.class,
             E2024D05.DATE, E2024D05.class,
-            E2024D06.DATE, E2024D06.class
+            E2024D06.DATE, E2024D06.class,
+            E2024D07.DATE, E2024D07.class
     );
 
     public static Puzzle getPuzzle(final PuzzleDate puzzleDate) {
