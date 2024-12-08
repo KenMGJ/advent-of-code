@@ -14,7 +14,18 @@ public class E2024D08Test {
     E2024D08 e2024D08 = new E2024D08();
 
     private static final String INPUT = """
-            """;
+            ............
+            ........0...
+            .....0......
+            .......0....
+            ....0.......
+            ......A.....
+            ............
+            ............
+            ........A...
+            .........A..
+            ............
+            ............""";
 
     @ParameterizedTest
     @MethodSource("testPart1Data")
@@ -24,7 +35,7 @@ public class E2024D08Test {
 
     private static Stream<Arguments> testPart1Data() {
         return Stream.of(
-                Arguments.of(INPUT, "-1")
+                Arguments.of(INPUT, "14")
         );
     }
 
@@ -36,7 +47,7 @@ public class E2024D08Test {
 
     private static Stream<Arguments> testPart2Data() {
         return Stream.of(
-                Arguments.of(INPUT, "-1")
+                Arguments.of(INPUT, "34")
         );
     }
 }
