@@ -46,8 +46,8 @@ class Challenge2023Day15 implements Challenge {
 
           bool replaced = false;
           for (final p in boxes[box]) {
-            if (p.left == key) {
-              p.right = val;
+            if (p.a == key) {
+              p.b = val;
               replaced = true;
             }
           }
@@ -62,7 +62,7 @@ class Challenge2023Day15 implements Challenge {
 
           int idx = -1;
           for (int i = 0; i < boxes[box].length; i++) {
-            if (boxes[box][i].left == key) {
+            if (boxes[box][i].a == key) {
               idx = i;
               break;
             }
@@ -77,7 +77,7 @@ class Challenge2023Day15 implements Challenge {
     int power = 0;
     for (int i = 0; i < boxes.length; i++) {
       for (int j = 0; j < boxes[i].length; j++) {
-        power += (i + 1) * (j + 1) * boxes[i][j].right;
+        power += (i + 1) * (j + 1) * boxes[i][j].b;
       }
     }
 

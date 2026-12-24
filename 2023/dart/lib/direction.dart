@@ -1,39 +1,55 @@
 enum Direction {
-  up(symbol: '^'),
-  right(symbol: '>'),
-  down(symbol: 'v'),
-  left(symbol: '<');
+  north(symbol: '^', rowOffset: -1, columnOffset: 0),
+  east(symbol: '>', rowOffset: 0, columnOffset: 1),
+  south(symbol: 'v', rowOffset: 1, columnOffset: 0),
+  west(symbol: '<', rowOffset: 0, columnOffset: -1);
 
   const Direction({
     required this.symbol,
+    required this.rowOffset,
+    required this.columnOffset,
   });
 
   final String symbol;
+  final int rowOffset;
+  final int columnOffset;
 
-  Direction turnRight() {
+  Direction reverse() {
     switch (this) {
-      case Direction.up:
-        return Direction.right;
-      case Direction.right:
-        return Direction.down;
-      case Direction.down:
-        return Direction.left;
-      case Direction.left:
-        return Direction.up;
+      case Direction.north:
+        return Direction.south;
+      case Direction.east:
+        return Direction.west;
+      case Direction.south:
+        return Direction.north;
+      case Direction.west:
+        return Direction.east;
     }
   }
 
-  Direction turnLeft() {
+  Direction right() {
     switch (this) {
-      case Direction.up:
-        return Direction.left;
-      case Direction.left:
-        return Direction.down;
-      case Direction.down:
-        return Direction.right;
-      case Direction.right:
-        return Direction.up;
+      case Direction.north:
+        return Direction.east;
+      case Direction.east:
+        return Direction.south;
+      case Direction.south:
+        return Direction.west;
+      case Direction.west:
+        return Direction.north;
     }
   }
 
+  Direction left() {
+    switch (this) {
+      case Direction.north:
+        return Direction.west;
+      case Direction.west:
+        return Direction.south;
+      case Direction.south:
+        return Direction.east;
+      case Direction.east:
+        return Direction.north;
+    }
+  }
 }

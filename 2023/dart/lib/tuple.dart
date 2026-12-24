@@ -1,23 +1,23 @@
 class Pair<T, U> {
-  T left;
-  U right;
+  T a;
+  U b;
 
-  Pair(this.left, this.right);
+  Pair(this.a, this.b);
 
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
       other is Pair &&
           runtimeType == other.runtimeType &&
-          left == other.left &&
-          right == other.right;
+          a == other.a &&
+          b == other.b;
 
   @override
-  int get hashCode => left.hashCode ^ right.hashCode;
+  int get hashCode => a.hashCode ^ b.hashCode;
 
   @override
   String toString() {
-    return 'Pair{left: $left, right: $right}';
+    return 'Pair{a: $a, b: $b}';
   }
 }
 

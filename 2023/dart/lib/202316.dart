@@ -33,7 +33,7 @@ class Challenge2023Day16 implements Challenge {
   String partOne(List<String> lines) {
     parseInput(lines);
 
-    move(Day16Key(0, 0, Direction.right));
+    move(Day16Key(0, 0, Direction.east));
 
     return countEnergizedTiles().toString();
   }
@@ -56,7 +56,7 @@ class Challenge2023Day16 implements Challenge {
 
     // count downs
     for (int i = 0; i < cave[0].length; i++) {
-      move(Day16Key(0, i, Direction.down));
+      move(Day16Key(0, i, Direction.south));
       final count = countEnergizedTiles();
       if (count > max) {
         max = count;
@@ -67,7 +67,7 @@ class Challenge2023Day16 implements Challenge {
     // count ups
     final lastRow = cave.length - 1;
     for (int i = 0; i < cave[lastRow].length; i++) {
-      move(Day16Key(lastRow, i, Direction.up));
+      move(Day16Key(lastRow, i, Direction.north));
       final count = countEnergizedTiles();
       if (count > max) {
         max = count;
@@ -77,7 +77,7 @@ class Challenge2023Day16 implements Challenge {
 
     // count rights
     for (int i = 0; i < cave.length; i++) {
-      move(Day16Key(i, 0, Direction.right));
+      move(Day16Key(i, 0, Direction.east));
       final count = countEnergizedTiles();
       if (count > max) {
         max = count;
@@ -88,7 +88,7 @@ class Challenge2023Day16 implements Challenge {
     // count lefts
     final lastColumn = cave[0].length - 1;
     for (int i = 0; i < cave.length; i++) {
-      move(Day16Key(i, lastColumn, Direction.left));
+      move(Day16Key(i, lastColumn, Direction.west));
       final count = countEnergizedTiles();
       if (count > max) {
         max = count;
@@ -126,65 +126,65 @@ class Challenge2023Day16 implements Challenge {
       String val = cave[row][column];
       if (val == '.') {
         final pair = next(row, column, direction);
-        move(Day16Key(pair.left, pair.right, direction));
+        move(Day16Key(pair.a, pair.b, direction));
       } else if (val == '/') {
 
         var d = direction;
         switch (direction) {
-          case Direction.up:
-            d = Direction.right;
+          case Direction.north:
+            d = Direction.east;
             break;
-          case Direction.right:
-            d = Direction.up;
+          case Direction.east:
+            d = Direction.north;
             break;
-          case Direction.down:
-            d = Direction.left;
+          case Direction.south:
+            d = Direction.west;
             break;
-          case Direction.left:
-            d = Direction.down;
+          case Direction.west:
+            d = Direction.south;
         }
 
 
         final pair = next(row, column, d);
-        move(Day16Key(pair.left, pair.right, d));
+        move(Day16Key(pair.a, pair.b, d));
       } else if (val == '\\') {
 
         var d = direction;
         switch (direction) {
-          case Direction.up:
-            d = Direction.left;
+          case Direction.north:
+            d = Direction.west;
             break;
-          case Direction.right:
-            d = Direction.down;
+          case Direction.east:
+            d = Direction.south;
             break;
-          case Direction.down:
-            d = Direction.right;
+          case Direction.south:
+            d = Direction.east;
             break;
-          case Direction.left:
-            d = Direction.up;
+          case Direction.west:
+            d = Direction.north;
         }
 
         final pair = next(row, column, d);
-        move(Day16Key(pair.left, pair.right, d));
+        move(Day16Key(pair.a, pair.b, d));
       } else if (val == '|') {
-        if (direction == Direction.up || direction == Direction.down) {
+        if (direction == Direction.north || direction == Direction.south) {
           final pair = next(row, column, direction);
-          move(Day16Key(pair.left, pair.right, direction));
+          move(Day16Key(pair.a, pair.b, direction));
         } else {
-          final pairUp = next(row, column, Direction.up);
-          move(Day16Key(pairUp.left, pairUp.right, Direction.up));
-          final pairDown = next(row, column, Direction.down);
-          move(Day16Key(pairDown.left, pairDown.right, Direction.down));
+          final pairUp = next(row, column, Direction.north);
+          move(Day16Key(pairUp.a, pairUp.b, Direction.north));
+          final pairDown = next(row, column, Direction.south);
+          move(Day16Key(pairDown.a, pairDown.b, Direction.south));
         }
       } else if (val == '-') {
-        if (direction == Direction.left || direction == Direction.right) {
+        if (direction == Direction.west || direction == Direction.east) {
           final pair = next(row, column, direction);
-          move(Day16Key(pair.left, pair.right, direction));
+          move(Day16Key(pair.a, pair.b, direction));
         } else {
-          final pairLeft = next(row, column, Direction.left);
-          move(Day16Key(pairLeft.left, pairLeft.right, Direction.left));
-          final pairRight = next(row, column, Direction.right);
-          move(Day16Key(pairRight.left, pairRight.right, Direction.right));
+          final pairLeft = next(row, column, Direction.west);
+          move(Day16Key(pairLeft.a, pairLeft.b, Direction.west));
+          final pairRight = next(row, column, Direction.east);
+          move(Day16Key(pairRight.a, pairRight.b, Direction.east));
         }
       }
     }
@@ -195,16 +195,16 @@ class Challenge2023Day16 implements Challenge {
     int c = column;
 
     switch (direction) {
-      case Direction.up:
+      case Direction.north:
         r--;
         break;
-      case Direction.right:
+      case Direction.east:
         c++;
         break;
-      case Direction.down:
+      case Direction.south:
         r++;
         break;
-      case Direction.left:
+      case Direction.west:
         c--;
     }
 
