@@ -31,7 +31,7 @@ func (r *Runner) Day16Part1(lines []string) {
 			d := device.Device{
 				R: r,
 			}
-			d.ExecOpName(op, p.Test[i].A, p.Test[i].B, p.Test[i].C)
+			d.Exec(op, p.Test[i].A, p.Test[i].B, p.Test[i].C)
 
 			if d.R[0] == p.After[i][0] && d.R[1] == p.After[i][1] && d.R[2] == p.After[i][2] && d.R[3] == p.After[i][3] {
 				ops.Add(op)
@@ -66,7 +66,7 @@ func (r *Runner) Day16Part1(lines []string) {
 
 func (r *Runner) Day16Part2(lines []string) {
 	p := parseDay16(lines)
-	d := device.NewDevice(p.Program, DAY_16_REGISTER_COUNT)
+	d := device.NewDeviceOpCodes(DAY_16_REGISTER_COUNT, p.Program)
 	d.Run()
 	fmt.Println(d.R[0])
 }

@@ -1,5 +1,11 @@
 package device
 
+import (
+	"regexp"
+
+	"github.com/KenMGJ/advent-of-code-2018/internal/util"
+)
+
 var Ops = [...]string{
 	"addr", "addi", "mulr", "muli", "banr", "bani", "borr", "bori",
 	"setr", "seti", "gtir", "gtri", "gtrr", "eqir", "eqri", "eqrr",
@@ -12,14 +18,20 @@ type OpAndArgs struct {
 	C  int
 }
 
-type Device struct {
-	Instr []OpAndArgs
-	R     []int
-
-	opMap map[int]string
+type OpNameAndArgs struct {
+	OpName string
+	A      int
+	B      int
+	C      int
 }
 
-func NewDevice(lines []OpAndArgs, registerCount int) *Device {
+type Device struct {
+	Instr []OpNameAndArgs
+	R     []int
+	Ptr   int
+}
+
+func NewDeviceOpCodes(registerCount int, lines []OpAndArgs) *Device {
 
 	opMap := make(map[int]string)
 	opMap[0] = "eqri"
@@ -39,25 +51,59 @@ func NewDevice(lines []OpAndArgs, registerCount int) *Device {
 	opMap[14] = "gtrr"
 	opMap[15] = "banr"
 
+	instr := []OpNameAndArgs{}
+	for _, l := range lines {
+		instr = append(instr, OpNameAndArgs{
+			OpName: opMap[l.Op],
+			A:      l.A,
+			B:      l.B,
+			C:      l.C,
+		})
+	}
+
+	return NewDevice(registerCount, instr)
+}
+
+func NewDeviceInstPtr(registerCount, ptr int, instr []OpNameAndArgs) *Device {
+	device := NewDevice(registerCount, instr)
+	device.Ptr = ptr
+	return device
+}
+
+func NewDevice(registerCount int, instr []OpNameAndArgs) *Device {
 	r := make([]int, registerCount)
 	return &Device{
-		Instr: lines,
+		Instr: instr,
+		Ptr:   -1,
 		R:     r,
-		opMap: opMap,
 	}
 }
 
 func (d *Device) Run() {
-	for _, o := range d.Instr {
-		d.Exec(o.Op, o.A, o.B, o.C)
+
+	ptr := 0
+
+	for ptr < len(d.Instr) {
+
+		if d.Ptr != -1 {
+			d.R[d.Ptr] = ptr
+		}
+
+		o := d.Instr[ptr]
+
+		// fmt.Printf("ip=%d %v %v", ptr, d.R, o)
+		d.Exec(o.OpName, o.A, o.B, o.C)
+		// fmt.Printf("%v\n", d.R)
+
+		if d.Ptr != -1 {
+			ptr = d.R[d.Ptr]
+		}
+
+		ptr++
 	}
 }
 
-func (d *Device) Exec(opcode, a, b, c int) {
-	d.ExecOpName(d.opMap[opcode], a, b, c)
-}
-
-func (d *Device) ExecOpName(op string, a, b, c int) {
+func (d *Device) Exec(op string, a, b, c int) {
 	switch op {
 	case "addr":
 		d.Addr(a, b, c)
@@ -180,4 +226,38 @@ func (d *Device) Eqrr(a, b, c int) {
 	} else {
 		d.R[c] = 0
 	}
+}
+
+func ParseDeviceSource(lines []string) (int, []OpNameAndArgs) {
+
+	ipMatcher := regexp.MustCompile(`^#ip (\d)$`)
+	instMatcher := regexp.MustCompile(`^(.*) (\d+) (\d+) (\d+)`)
+
+	ip := 0
+	pgrm := []OpNameAndArgs{}
+
+	for _, l := range lines {
+		matches := ipMatcher.FindStringSubmatch(l)
+		if len(matches) == 2 {
+			ip = util.MustConvertDecimalStringToInt(matches[1])
+			continue
+		}
+
+		matches = instMatcher.FindStringSubmatch(l)
+		if len(matches) == 5 {
+
+			a := util.MustConvertDecimalStringToInt(matches[2])
+			b := util.MustConvertDecimalStringToInt(matches[3])
+			c := util.MustConvertDecimalStringToInt(matches[4])
+
+			pgrm = append(pgrm, OpNameAndArgs{
+				OpName: matches[1],
+				A:      a,
+				B:      b,
+				C:      c,
+			})
+		}
+	}
+
+	return ip, pgrm
 }
