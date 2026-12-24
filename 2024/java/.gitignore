@@ -37,3 +37,4 @@ out
 
 # Downloaded input files
 input
+!gradle/wrapper/gradle-wrapper.jar

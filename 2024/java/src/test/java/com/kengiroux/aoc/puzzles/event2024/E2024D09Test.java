@@ -14,7 +14,7 @@ public class E2024D09Test {
     E2024D09 e2024D09 = new E2024D09();
 
     private static final String INPUT = """
-            """;
+            2333133121414131402""";
 
     @ParameterizedTest
     @MethodSource("testPart1Data")
@@ -24,7 +24,7 @@ public class E2024D09Test {
 
     private static Stream<Arguments> testPart1Data() {
         return Stream.of(
-                Arguments.of(INPUT, "-1")
+                Arguments.of(INPUT, "1928")
         );
     }
 
