@@ -180,7 +180,7 @@ class Point3D {
 
 extension Point3D: CustomStringConvertible {
     public var description: String {
-        return "(\(x),\(y),\(z)"
+        return "(\(x),\(y),\(z))"
     }
 }
 

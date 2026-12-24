@@ -8,7 +8,7 @@
 import Foundation
 
 let input_day17_0 = """
+>>><<><>><<<>><>>><<<>>><<<><<<>><>><<>>
 """
 
-let input_day17 = """
-"""
+let input_day17 = readInput("day17")

@@ -11,12 +11,20 @@
 		6F10876C2939221400F7BE44 /* challenge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F10876B2939221400F7BE44 /* challenge.swift */; };
 		6F10876E2939227000F7BE44 /* day01-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F10876D2939227000F7BE44 /* day01-input.swift */; };
 		6F108770293922BF00F7BE44 /* day01.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F10876F293922BF00F7BE44 /* day01.swift */; };
+		6F24572C2958734A00C9CEDF /* day25-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F24572B2958734A00C9CEDF /* day25-input.swift */; };
+		6F24572E2958736C00C9CEDF /* day25.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F24572D2958736C00C9CEDF /* day25.swift */; };
 		6F280FDB294794CE0005320D /* day13-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F280FDA294794CD0005320D /* day13-input.swift */; };
 		6F280FDD2947950C0005320D /* day13.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F280FDC2947950C0005320D /* day13.swift */; };
+		6F3C95EC294E677100B7FA66 /* day18-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F3C95EB294E677100B7FA66 /* day18-input.swift */; };
+		6F3C95EE294E679A00B7FA66 /* day18.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F3C95ED294E679A00B7FA66 /* day18.swift */; };
+		6F41BD9A2955D9C900674F5F /* day23.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F41BD992955D9C900674F5F /* day23.swift */; };
+		6F41BD9C2955D9D500674F5F /* day23-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F41BD9B2955D9D500674F5F /* day23-input.swift */; };
 		6F5BD8DE294D14D300CF1AD1 /* day17-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F5BD8DD294D14D300CF1AD1 /* day17-input.swift */; };
 		6F5BD8E1294D150F00CF1AD1 /* day17.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F5BD8E0294D150E00CF1AD1 /* day17.swift */; };
 		6F5DF62D293C66290058E183 /* day05-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F5DF62C293C66290058E183 /* day05-input.swift */; };
 		6F5DF62F293C66360058E183 /* day05.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F5DF62E293C66360058E183 /* day05.swift */; };
+		6F664D202951D65300159A3C /* day20.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F664D1F2951D65300159A3C /* day20.swift */; };
+		6F664D222951D65E00159A3C /* day20-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F664D212951D65E00159A3C /* day20-input.swift */; };
 		6F667039293B7032000D47E8 /* day03-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F667038293B7032000D47E8 /* day03-input.swift */; };
 		6F66703B293B7046000D47E8 /* day03.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F66703A293B7046000D47E8 /* day03.swift */; };
 		6F66703D293B7A4B000D47E8 /* day04-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F66703C293B7A4B000D47E8 /* day04-input.swift */; };
@@ -27,6 +35,12 @@
 		6F8960282939BD390061AD65 /* day02.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F8960272939BD390061AD65 /* day02.swift */; };
 		6F94A86B2948BCEA0002C04D /* day14-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F94A86A2948BCEA0002C04D /* day14-input.swift */; };
 		6F94A86D2948BD160002C04D /* day14.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F94A86C2948BD160002C04D /* day14.swift */; };
+		6F9DCA1D2950882100D66204 /* day19-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F9DCA1C2950882100D66204 /* day19-input.swift */; };
+		6F9DCA1F2950885400D66204 /* day19.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F9DCA1E2950885400D66204 /* day19.swift */; };
+		6FCFF0402953274F00BFAAE2 /* day21-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FCFF03F2953274F00BFAAE2 /* day21-input.swift */; };
+		6FCFF0422953279C00BFAAE2 /* day21.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FCFF0412953279C00BFAAE2 /* day21.swift */; };
+		6FCFF04429533A7500BFAAE2 /* day22-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FCFF04329533A7500BFAAE2 /* day22-input.swift */; };
+		6FCFF04629533A9A00BFAAE2 /* day22.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FCFF04529533A9A00BFAAE2 /* day22.swift */; };
 		6FE6C1AB294BA4D20043968F /* day16-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FE6C1AA294BA4D20043968F /* day16-input.swift */; };
 		6FE6C1AD294BA4F60043968F /* day16.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FE6C1AC294BA4F60043968F /* day16.swift */; };
 		6FFFA06A294A213000FBA4A4 /* day15-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FFFA069294A213000FBA4A4 /* day15-input.swift */; };
@@ -67,12 +81,20 @@
 		6F10876B2939221400F7BE44 /* challenge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = challenge.swift; sourceTree = "<group>"; };
 		6F10876D2939227000F7BE44 /* day01-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day01-input.swift"; sourceTree = "<group>"; };
 		6F10876F293922BF00F7BE44 /* day01.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day01.swift; sourceTree = "<group>"; };
+		6F24572B2958734A00C9CEDF /* day25-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day25-input.swift"; sourceTree = "<group>"; };
+		6F24572D2958736C00C9CEDF /* day25.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day25.swift; sourceTree = "<group>"; };
 		6F280FDA294794CD0005320D /* day13-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day13-input.swift"; sourceTree = "<group>"; };
 		6F280FDC2947950C0005320D /* day13.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day13.swift; sourceTree = "<group>"; };
+		6F3C95EB294E677100B7FA66 /* day18-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day18-input.swift"; sourceTree = "<group>"; };
+		6F3C95ED294E679A00B7FA66 /* day18.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day18.swift; sourceTree = "<group>"; };
+		6F41BD992955D9C900674F5F /* day23.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day23.swift; sourceTree = "<group>"; };
+		6F41BD9B2955D9D500674F5F /* day23-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day23-input.swift"; sourceTree = "<group>"; };
 		6F5BD8DD294D14D300CF1AD1 /* day17-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day17-input.swift"; sourceTree = "<group>"; };
 		6F5BD8E0294D150E00CF1AD1 /* day17.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day17.swift; sourceTree = "<group>"; };
 		6F5DF62C293C66290058E183 /* day05-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day05-input.swift"; sourceTree = "<group>"; };
 		6F5DF62E293C66360058E183 /* day05.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day05.swift; sourceTree = "<group>"; };
+		6F664D1F2951D65300159A3C /* day20.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day20.swift; sourceTree = "<group>"; };
+		6F664D212951D65E00159A3C /* day20-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day20-input.swift"; sourceTree = "<group>"; };
 		6F667038293B7032000D47E8 /* day03-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day03-input.swift"; sourceTree = "<group>"; };
 		6F66703A293B7046000D47E8 /* day03.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day03.swift; sourceTree = "<group>"; };
 		6F66703C293B7A4B000D47E8 /* day04-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day04-input.swift"; sourceTree = "<group>"; };
@@ -83,6 +105,12 @@
 		6F8960272939BD390061AD65 /* day02.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day02.swift; sourceTree = "<group>"; };
 		6F94A86A2948BCEA0002C04D /* day14-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day14-input.swift"; sourceTree = "<group>"; };
 		6F94A86C2948BD160002C04D /* day14.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day14.swift; sourceTree = "<group>"; };
+		6F9DCA1C2950882100D66204 /* day19-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day19-input.swift"; sourceTree = "<group>"; };
+		6F9DCA1E2950885400D66204 /* day19.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day19.swift; sourceTree = "<group>"; };
+		6FCFF03F2953274F00BFAAE2 /* day21-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day21-input.swift"; sourceTree = "<group>"; };
+		6FCFF0412953279C00BFAAE2 /* day21.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day21.swift; sourceTree = "<group>"; };
+		6FCFF04329533A7500BFAAE2 /* day22-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day22-input.swift"; sourceTree = "<group>"; };
+		6FCFF04529533A9A00BFAAE2 /* day22.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day22.swift; sourceTree = "<group>"; };
 		6FE6C1AA294BA4D20043968F /* day16-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day16-input.swift"; sourceTree = "<group>"; };
 		6FE6C1AC294BA4F60043968F /* day16.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day16.swift; sourceTree = "<group>"; };
 		6FFFA069294A213000FBA4A4 /* day15-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day15-input.swift"; sourceTree = "<group>"; };
@@ -157,7 +185,14 @@
 				6FFFA069294A213000FBA4A4 /* day15-input.swift */,
 				6FE6C1AA294BA4D20043968F /* day16-input.swift */,
 				6F5BD8DD294D14D300CF1AD1 /* day17-input.swift */,
+				6F3C95EB294E677100B7FA66 /* day18-input.swift */,
+				6F9DCA1C2950882100D66204 /* day19-input.swift */,
+				6F664D212951D65E00159A3C /* day20-input.swift */,
+				6FCFF03F2953274F00BFAAE2 /* day21-input.swift */,
+				6FCFF04329533A7500BFAAE2 /* day22-input.swift */,
+				6F41BD9B2955D9D500674F5F /* day23-input.swift */,
 				BD8706CD29422B3600BB2E25 /* day23-event2021.swift */,
+				6F24572B2958734A00C9CEDF /* day25-input.swift */,
 				6F10876F293922BF00F7BE44 /* day01.swift */,
 				6F8960272939BD390061AD65 /* day02.swift */,
 				6F66703A293B7046000D47E8 /* day03.swift */,
@@ -175,6 +210,13 @@
 				6FFFA06B294A214F00FBA4A4 /* day15.swift */,
 				6FE6C1AC294BA4F60043968F /* day16.swift */,
 				6F5BD8E0294D150E00CF1AD1 /* day17.swift */,
+				6F3C95ED294E679A00B7FA66 /* day18.swift */,
+				6F9DCA1E2950885400D66204 /* day19.swift */,
+				6F664D1F2951D65300159A3C /* day20.swift */,
+				6FCFF0412953279C00BFAAE2 /* day21.swift */,
+				6FCFF04529533A9A00BFAAE2 /* day22.swift */,
+				6F41BD992955D9C900674F5F /* day23.swift */,
+				6F24572D2958736C00C9CEDF /* day25.swift */,
 			);
 			path = "advent-of-code-2022";
 			sourceTree = "<group>";
@@ -207,7 +249,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1410;
-				LastUpgradeCheck = 1410;
+				LastUpgradeCheck = 1420;
 				TargetAttributes = {
 					6F108760293921A000F7BE44 = {
 						CreatedOnToolsVersion = 14.1;
@@ -238,44 +280,58 @@
 			buildActionMask = 2147483647;
 			files = (
 				6F108765293921A100F7BE44 /* main.swift in Sources */,
+				6F664D222951D65E00159A3C /* day20-input.swift in Sources */,
 				6F8960262939BD0E0061AD65 /* day02-input.swift in Sources */,
 				BD0AAF8A2945B69D0035F57B /* day12-input.swift in Sources */,
 				6F280FDB294794CE0005320D /* day13-input.swift in Sources */,
 				BDFC33A4294457210044D9C4 /* day11.swift in Sources */,
+				6FCFF04629533A9A00BFAAE2 /* day22.swift in Sources */,
 				BD0CAF68293F148B0065F216 /* day07-input.swift in Sources */,
 				BDB9D5A92940DA1F00D1BD9A /* collections.swift in Sources */,
 				6F66703D293B7A4B000D47E8 /* day04-input.swift in Sources */,
 				6F280FDD2947950C0005320D /* day13.swift in Sources */,
 				6F94A86D2948BD160002C04D /* day14.swift in Sources */,
 				BDB9D5AB2940DDCF00D1BD9A /* lists.swift in Sources */,
+				6FCFF0402953274F00BFAAE2 /* day21-input.swift in Sources */,
 				6F8960282939BD390061AD65 /* day02.swift in Sources */,
 				6FFFA06A294A213000FBA4A4 /* day15-input.swift in Sources */,
 				6F108770293922BF00F7BE44 /* day01.swift in Sources */,
 				6FFFA06C294A214F00FBA4A4 /* day15.swift in Sources */,
 				BDDA28A129406AB60063556C /* day08-input.swift in Sources */,
 				BD0AAF8C2945B6C50035F57B /* day12.swift in Sources */,
+				6F24572C2958734A00C9CEDF /* day25-input.swift in Sources */,
+				6F41BD9C2955D9D500674F5F /* day23-input.swift in Sources */,
+				6F41BD9A2955D9C900674F5F /* day23.swift in Sources */,
 				BDFC33A2294456FE0044D9C4 /* day11-input.swift in Sources */,
 				6F5DF62F293C66360058E183 /* day05.swift in Sources */,
 				6F6974A8293E0AF100A6768C /* day06-input.swift in Sources */,
 				6F5BD8DE294D14D300CF1AD1 /* day17-input.swift in Sources */,
+				6FCFF0422953279C00BFAAE2 /* day21.swift in Sources */,
 				6F10876E2939227000F7BE44 /* day01-input.swift in Sources */,
 				BDB9D5AD2941B97800D1BD9A /* day09-input.swift in Sources */,
+				6F3C95EE294E679A00B7FA66 /* day18.swift in Sources */,
 				6F667039293B7032000D47E8 /* day03-input.swift in Sources */,
 				6F5DF62D293C66290058E183 /* day05-input.swift in Sources */,
 				BD8706CE29422B3600BB2E25 /* day23-event2021.swift in Sources */,
 				BD33DF342943767700CDE7BE /* day10-input.swift in Sources */,
 				BD33DF36294376AE00CDE7BE /* day10.swift in Sources */,
+				6F664D202951D65300159A3C /* day20.swift in Sources */,
 				BD0CAF6A293F149B0065F216 /* day07.swift in Sources */,
 				6F6974AA293E0B0000A6768C /* day06.swift in Sources */,
 				6FE6C1AB294BA4D20043968F /* day16-input.swift in Sources */,
 				BD8706CC29422ACC00BB2E25 /* day23-event2021-input.swift in Sources */,
+				6F24572E2958736C00C9CEDF /* day25.swift in Sources */,
 				BDDA28A329406AD10063556C /* day08.swift in Sources */,
 				6F94A86B2948BCEA0002C04D /* day14-input.swift in Sources */,
+				6F3C95EC294E677100B7FA66 /* day18-input.swift in Sources */,
 				6F10876C2939221400F7BE44 /* challenge.swift in Sources */,
 				6F66703F293B7A57000D47E8 /* day04.swift in Sources */,
+				6F9DCA1F2950885400D66204 /* day19.swift in Sources */,
 				6F5BD8E1294D150F00CF1AD1 /* day17.swift in Sources */,
 				6FE6C1AD294BA4F60043968F /* day16.swift in Sources */,
 				6F66703B293B7046000D47E8 /* day03.swift in Sources */,
+				6FCFF04429533A7500BFAAE2 /* day22-input.swift in Sources */,
+				6F9DCA1D2950882100D66204 /* day19-input.swift in Sources */,
 				BDB9D5AF2941B9A400D1BD9A /* day09.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -316,6 +372,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -376,6 +433,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -399,8 +457,10 @@
 		6F108769293921A100F7BE44 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = R4H7R67RR5;
 				ENABLE_HARDENED_RUNTIME = YES;
 				MACOSX_DEPLOYMENT_TARGET = 12.4;
@@ -412,8 +472,10 @@
 		6F10876A293921A100F7BE44 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = R4H7R67RR5;
 				ENABLE_HARDENED_RUNTIME = YES;
 				MACOSX_DEPLOYMENT_TARGET = 12.4;
