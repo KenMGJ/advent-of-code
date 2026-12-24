@@ -1,0 +1,14 @@
+# Puzzle inputs stay on this Mac: Advent of Code asks that inputs not be shared.
+# Each solution reads its input from one of these places.
+20*/swift/input/
+20*/go/input/live/
+2015/java/resources/*.txt
+20*/perl/**/*.txt
+!20*/perl/**/*test*.txt
+!20*/perl/**/*example*.txt
+2023/dart/input/
+2024/java/input/
+
+# Editors and build output
+xcuserdata/
+.DS_Store
