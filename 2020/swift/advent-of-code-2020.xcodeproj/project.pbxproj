@@ -1,0 +1,500 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6F0B0C5E258BDF2B0085DB99 /* day18-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F0B0C5D258BDF2B0085DB99 /* day18-input.swift */; };
+		6F0B0C61258BDF560085DB99 /* day18.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F0B0C60258BDF560085DB99 /* day18.swift */; };
+		6F0EFA5E2587999C00CA5AEA /* day14-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F0EFA5D2587999C00CA5AEA /* day14-input.swift */; };
+		6F0EFA61258799D200CA5AEA /* day14.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F0EFA60258799D200CA5AEA /* day14.swift */; };
+		6F0EFA662587EBD200CA5AEA /* day15-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F0EFA652587EBD200CA5AEA /* day15-input.swift */; };
+		6F0EFA692587EC0000CA5AEA /* day15.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F0EFA682587EC0000CA5AEA /* day15.swift */; };
+		6F110700258CC7F900471F82 /* binary tree.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1106FF258CC7F900471F82 /* binary tree.swift */; };
+		6F110704258CFFFF00471F82 /* day19-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F110703258CFFFF00471F82 /* day19-input.swift */; };
+		6F110707258D002000471F82 /* day19.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F110706258D002000471F82 /* day19.swift */; };
+		6F1E0BF5257A58BB0028B663 /* day04-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1E0BF4257A58BB0028B663 /* day04-input.swift */; };
+		6F1E0BF8257A63270028B663 /* day01-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1E0BF7257A63270028B663 /* day01-input.swift */; };
+		6F1E0BFC257A637D0028B663 /* day02-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1E0BFB257A637D0028B663 /* day02-input.swift */; };
+		6F1E0C00257A63E40028B663 /* day03-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1E0BFF257A63E40028B663 /* day03-input.swift */; };
+		6F1E0C05257A6B930028B663 /* day05-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1E0C04257A6B930028B663 /* day05-input.swift */; };
+		6F1E0C08257A6BC40028B663 /* day05.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1E0C07257A6BC40028B663 /* day05.swift */; };
+		6F2B5D87259408280093835B /* day24-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2B5D86259408280093835B /* day24-input.swift */; };
+		6F2B5D8A259408450093835B /* day24.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2B5D89259408450093835B /* day24.swift */; };
+		6F2C98D125817BE800FE93EF /* day10-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2C98D025817BE800FE93EF /* day10-input.swift */; };
+		6F2C98D425817C1100FE93EF /* day10.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2C98D325817C1100FE93EF /* day10.swift */; };
+		6F2E9BA12592CAA500BE553D /* day22-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2E9BA02592CAA500BE553D /* day22-input.swift */; };
+		6F2E9BA52592CAC700BE553D /* day22.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2E9BA42592CAC700BE553D /* day22.swift */; };
+		6F2E9BA92592D8C800BE553D /* day23-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2E9BA82592D8C800BE553D /* day23-input.swift */; };
+		6F2E9BAC2592D90100BE553D /* day23.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2E9BAB2592D90100BE553D /* day23.swift */; };
+		6F33007E258E38690085B83A /* day20-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F33007D258E38690085B83A /* day20-input.swift */; };
+		6F330081258E388D0085B83A /* day20.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F330080258E388D0085B83A /* day20.swift */; };
+		6F3C609B2577C4D000227463 /* day03.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F3C609A2577C4D000227463 /* day03.swift */; };
+		6F48BF3A2590D381003B7E74 /* day21-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F48BF392590D381003B7E74 /* day21-input.swift */; };
+		6F48BF3D2590D39F003B7E74 /* day21.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F48BF3C2590D39F003B7E74 /* day21.swift */; };
+		6F76859C25839EED004D60D0 /* day12-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F76859B25839EED004D60D0 /* day12-input.swift */; };
+		6F76859F25839F17004D60D0 /* day12.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F76859E25839F17004D60D0 /* day12.swift */; };
+		6F776925257FACA0007C198B /* console.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F776924257FACA0007C198B /* console.swift */; };
+		6F776928257FC089007C198B /* day09-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F776927257FC089007C198B /* day09-input.swift */; };
+		6F77692B257FC0A8007C198B /* day09.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F77692A257FC0A8007C198B /* day09.swift */; };
+		6F78E43B257E6DC9009A39BD /* day08-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F78E43A257E6DC9009A39BD /* day08-input.swift */; };
+		6F78E43E257E6DE8009A39BD /* day08.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F78E43D257E6DE8009A39BD /* day08.swift */; };
+		6F7E95E3257CF7430038D8AC /* day07-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F7E95E2257CF7430038D8AC /* day07-input.swift */; };
+		6F7E95E6257CF7540038D8AC /* day07.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F7E95E5257CF7540038D8AC /* day07.swift */; };
+		6F9EA7142585161F00317256 /* day13-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F9EA7132585161F00317256 /* day13-input.swift */; };
+		6F9EA7172585164200317256 /* day13.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F9EA7162585164200317256 /* day13.swift */; };
+		6FA705B8257916D100C82EBE /* day04.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FA705B7257916D100C82EBE /* day04.swift */; };
+		6FB457802589A2C600E01308 /* day16-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FB4577F2589A2C600E01308 /* day16-input.swift */; };
+		6FB457832589A2ED00E01308 /* day16.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FB457822589A2ED00E01308 /* day16.swift */; };
+		6FC64E862582BD670027FD04 /* day11-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FC64E852582BD670027FD04 /* day11-input.swift */; };
+		6FC64E892582BD710027FD04 /* day11.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FC64E882582BD710027FD04 /* day11.swift */; };
+		6FC99D33257678F400864BA2 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FC99D32257678F400864BA2 /* main.swift */; };
+		6FC99D3B2576793300864BA2 /* day01.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FC99D3A2576793300864BA2 /* day01.swift */; };
+		6FC99D3E2576820300864BA2 /* challenge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FC99D3D2576820300864BA2 /* challenge.swift */; };
+		6FD991CD25771E84001D730C /* day02.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FD991CC25771E84001D730C /* day02.swift */; };
+		6FDB3273257BAE26002EBAE3 /* day06-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FDB3272257BAE26002EBAE3 /* day06-input.swift */; };
+		6FDB3276257BAE57002EBAE3 /* day06.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FDB3275257BAE57002EBAE3 /* day06.swift */; };
+		6FEF66FC2594E6F000BAF5D0 /* day25-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FEF66FB2594E6F000BAF5D0 /* day25-input.swift */; };
+		6FEF66FF2594E71A00BAF5D0 /* day25.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FEF66FE2594E71A00BAF5D0 /* day25.swift */; };
+		6FFC77FD258B0187004285E8 /* day17-input.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FFC77FC258B0187004285E8 /* day17-input.swift */; };
+		6FFC7800258B01B7004285E8 /* day17.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FFC77FF258B01B7004285E8 /* day17.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6FC99D2D257678F400864BA2 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		6F0B0C5D258BDF2B0085DB99 /* day18-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day18-input.swift"; sourceTree = "<group>"; };
+		6F0B0C60258BDF560085DB99 /* day18.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day18.swift; sourceTree = "<group>"; };
+		6F0EFA5D2587999C00CA5AEA /* day14-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day14-input.swift"; sourceTree = "<group>"; };
+		6F0EFA60258799D200CA5AEA /* day14.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day14.swift; sourceTree = "<group>"; };
+		6F0EFA652587EBD200CA5AEA /* day15-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day15-input.swift"; sourceTree = "<group>"; };
+		6F0EFA682587EC0000CA5AEA /* day15.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day15.swift; sourceTree = "<group>"; };
+		6F1106FF258CC7F900471F82 /* binary tree.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "binary tree.swift"; sourceTree = "<group>"; };
+		6F110703258CFFFF00471F82 /* day19-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day19-input.swift"; sourceTree = "<group>"; };
+		6F110706258D002000471F82 /* day19.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day19.swift; sourceTree = "<group>"; };
+		6F1E0BF4257A58BB0028B663 /* day04-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day04-input.swift"; sourceTree = "<group>"; };
+		6F1E0BF7257A63270028B663 /* day01-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day01-input.swift"; sourceTree = "<group>"; };
+		6F1E0BFB257A637D0028B663 /* day02-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day02-input.swift"; sourceTree = "<group>"; };
+		6F1E0BFF257A63E40028B663 /* day03-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day03-input.swift"; sourceTree = "<group>"; };
+		6F1E0C04257A6B930028B663 /* day05-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day05-input.swift"; sourceTree = "<group>"; };
+		6F1E0C07257A6BC40028B663 /* day05.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day05.swift; sourceTree = "<group>"; };
+		6F2B5D86259408280093835B /* day24-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day24-input.swift"; sourceTree = "<group>"; };
+		6F2B5D89259408450093835B /* day24.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day24.swift; sourceTree = "<group>"; };
+		6F2C98D025817BE800FE93EF /* day10-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day10-input.swift"; sourceTree = "<group>"; };
+		6F2C98D325817C1100FE93EF /* day10.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day10.swift; sourceTree = "<group>"; };
+		6F2E9BA02592CAA500BE553D /* day22-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day22-input.swift"; sourceTree = "<group>"; };
+		6F2E9BA42592CAC700BE553D /* day22.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day22.swift; sourceTree = "<group>"; };
+		6F2E9BA82592D8C800BE553D /* day23-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day23-input.swift"; sourceTree = "<group>"; };
+		6F2E9BAB2592D90100BE553D /* day23.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day23.swift; sourceTree = "<group>"; };
+		6F33007D258E38690085B83A /* day20-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day20-input.swift"; sourceTree = "<group>"; };
+		6F330080258E388D0085B83A /* day20.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day20.swift; sourceTree = "<group>"; };
+		6F3C609A2577C4D000227463 /* day03.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day03.swift; sourceTree = "<group>"; };
+		6F48BF392590D381003B7E74 /* day21-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day21-input.swift"; sourceTree = "<group>"; };
+		6F48BF3C2590D39F003B7E74 /* day21.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day21.swift; sourceTree = "<group>"; };
+		6F76859B25839EED004D60D0 /* day12-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day12-input.swift"; sourceTree = "<group>"; };
+		6F76859E25839F17004D60D0 /* day12.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day12.swift; sourceTree = "<group>"; };
+		6F776924257FACA0007C198B /* console.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = console.swift; sourceTree = "<group>"; };
+		6F776927257FC089007C198B /* day09-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day09-input.swift"; sourceTree = "<group>"; };
+		6F77692A257FC0A8007C198B /* day09.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day09.swift; sourceTree = "<group>"; };
+		6F78E43A257E6DC9009A39BD /* day08-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day08-input.swift"; sourceTree = "<group>"; };
+		6F78E43D257E6DE8009A39BD /* day08.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day08.swift; sourceTree = "<group>"; };
+		6F7E95E2257CF7430038D8AC /* day07-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day07-input.swift"; sourceTree = "<group>"; };
+		6F7E95E5257CF7540038D8AC /* day07.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day07.swift; sourceTree = "<group>"; };
+		6F9EA7132585161F00317256 /* day13-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day13-input.swift"; sourceTree = "<group>"; };
+		6F9EA7162585164200317256 /* day13.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day13.swift; sourceTree = "<group>"; };
+		6FA705B7257916D100C82EBE /* day04.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day04.swift; sourceTree = "<group>"; };
+		6FB4577F2589A2C600E01308 /* day16-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day16-input.swift"; sourceTree = "<group>"; };
+		6FB457822589A2ED00E01308 /* day16.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day16.swift; sourceTree = "<group>"; };
+		6FC64E852582BD670027FD04 /* day11-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day11-input.swift"; sourceTree = "<group>"; };
+		6FC64E882582BD710027FD04 /* day11.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day11.swift; sourceTree = "<group>"; };
+		6FC99D2F257678F400864BA2 /* advent-of-code-2020 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "advent-of-code-2020"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6FC99D32257678F400864BA2 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		6FC99D3A2576793300864BA2 /* day01.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day01.swift; sourceTree = "<group>"; };
+		6FC99D3D2576820300864BA2 /* challenge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = challenge.swift; sourceTree = "<group>"; };
+		6FD991CC25771E84001D730C /* day02.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day02.swift; sourceTree = "<group>"; };
+		6FDB3272257BAE26002EBAE3 /* day06-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day06-input.swift"; sourceTree = "<group>"; };
+		6FDB3275257BAE57002EBAE3 /* day06.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day06.swift; sourceTree = "<group>"; };
+		6FEF66FB2594E6F000BAF5D0 /* day25-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day25-input.swift"; sourceTree = "<group>"; };
+		6FEF66FE2594E71A00BAF5D0 /* day25.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day25.swift; sourceTree = "<group>"; };
+		6FFC77FC258B0187004285E8 /* day17-input.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "day17-input.swift"; sourceTree = "<group>"; };
+		6FFC77FF258B01B7004285E8 /* day17.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day17.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6FC99D2C257678F400864BA2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6FC99D26257678F400864BA2 = {
+			isa = PBXGroup;
+			children = (
+				6FC99D31257678F400864BA2 /* advent-of-code-2020 */,
+				6FC99D30257678F400864BA2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6FC99D30257678F400864BA2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6FC99D2F257678F400864BA2 /* advent-of-code-2020 */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6FC99D31257678F400864BA2 /* advent-of-code-2020 */ = {
+			isa = PBXGroup;
+			children = (
+				6FC99D32257678F400864BA2 /* main.swift */,
+				6F1106FF258CC7F900471F82 /* binary tree.swift */,
+				6FC99D3D2576820300864BA2 /* challenge.swift */,
+				6F776924257FACA0007C198B /* console.swift */,
+				6F1E0BF7257A63270028B663 /* day01-input.swift */,
+				6F1E0BFB257A637D0028B663 /* day02-input.swift */,
+				6F1E0BFF257A63E40028B663 /* day03-input.swift */,
+				6F1E0BF4257A58BB0028B663 /* day04-input.swift */,
+				6F1E0C04257A6B930028B663 /* day05-input.swift */,
+				6FDB3272257BAE26002EBAE3 /* day06-input.swift */,
+				6F7E95E2257CF7430038D8AC /* day07-input.swift */,
+				6F78E43A257E6DC9009A39BD /* day08-input.swift */,
+				6F776927257FC089007C198B /* day09-input.swift */,
+				6F2C98D025817BE800FE93EF /* day10-input.swift */,
+				6FC64E852582BD670027FD04 /* day11-input.swift */,
+				6F76859B25839EED004D60D0 /* day12-input.swift */,
+				6F9EA7132585161F00317256 /* day13-input.swift */,
+				6F0EFA5D2587999C00CA5AEA /* day14-input.swift */,
+				6F0EFA652587EBD200CA5AEA /* day15-input.swift */,
+				6FB4577F2589A2C600E01308 /* day16-input.swift */,
+				6FFC77FC258B0187004285E8 /* day17-input.swift */,
+				6F0B0C5D258BDF2B0085DB99 /* day18-input.swift */,
+				6F110703258CFFFF00471F82 /* day19-input.swift */,
+				6F33007D258E38690085B83A /* day20-input.swift */,
+				6F48BF392590D381003B7E74 /* day21-input.swift */,
+				6F2E9BA02592CAA500BE553D /* day22-input.swift */,
+				6F2E9BA82592D8C800BE553D /* day23-input.swift */,
+				6F2B5D86259408280093835B /* day24-input.swift */,
+				6FEF66FB2594E6F000BAF5D0 /* day25-input.swift */,
+				6FC99D3A2576793300864BA2 /* day01.swift */,
+				6FD991CC25771E84001D730C /* day02.swift */,
+				6F3C609A2577C4D000227463 /* day03.swift */,
+				6FA705B7257916D100C82EBE /* day04.swift */,
+				6F1E0C07257A6BC40028B663 /* day05.swift */,
+				6FDB3275257BAE57002EBAE3 /* day06.swift */,
+				6F7E95E5257CF7540038D8AC /* day07.swift */,
+				6F78E43D257E6DE8009A39BD /* day08.swift */,
+				6F77692A257FC0A8007C198B /* day09.swift */,
+				6F2C98D325817C1100FE93EF /* day10.swift */,
+				6FC64E882582BD710027FD04 /* day11.swift */,
+				6F76859E25839F17004D60D0 /* day12.swift */,
+				6F9EA7162585164200317256 /* day13.swift */,
+				6F0EFA60258799D200CA5AEA /* day14.swift */,
+				6F0EFA682587EC0000CA5AEA /* day15.swift */,
+				6FB457822589A2ED00E01308 /* day16.swift */,
+				6FFC77FF258B01B7004285E8 /* day17.swift */,
+				6F0B0C60258BDF560085DB99 /* day18.swift */,
+				6F110706258D002000471F82 /* day19.swift */,
+				6F330080258E388D0085B83A /* day20.swift */,
+				6F48BF3C2590D39F003B7E74 /* day21.swift */,
+				6F2E9BA42592CAC700BE553D /* day22.swift */,
+				6F2E9BAB2592D90100BE553D /* day23.swift */,
+				6F2B5D89259408450093835B /* day24.swift */,
+				6FEF66FE2594E71A00BAF5D0 /* day25.swift */,
+			);
+			path = "advent-of-code-2020";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6FC99D2E257678F400864BA2 /* advent-of-code-2020 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6FC99D36257678F400864BA2 /* Build configuration list for PBXNativeTarget "advent-of-code-2020" */;
+			buildPhases = (
+				6FC99D2B257678F400864BA2 /* Sources */,
+				6FC99D2C257678F400864BA2 /* Frameworks */,
+				6FC99D2D257678F400864BA2 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "advent-of-code-2020";
+			productName = "advent-of-code-2020";
+			productReference = 6FC99D2F257678F400864BA2 /* advent-of-code-2020 */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6FC99D27257678F400864BA2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1220;
+				LastUpgradeCheck = 1230;
+				TargetAttributes = {
+					6FC99D2E257678F400864BA2 = {
+						CreatedOnToolsVersion = 12.2;
+					};
+				};
+			};
+			buildConfigurationList = 6FC99D2A257678F400864BA2 /* Build configuration list for PBXProject "advent-of-code-2020" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6FC99D26257678F400864BA2;
+			productRefGroup = 6FC99D30257678F400864BA2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6FC99D2E257678F400864BA2 /* advent-of-code-2020 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6FC99D2B257678F400864BA2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6F1E0BF8257A63270028B663 /* day01-input.swift in Sources */,
+				6FC99D33257678F400864BA2 /* main.swift in Sources */,
+				6F330081258E388D0085B83A /* day20.swift in Sources */,
+				6F776925257FACA0007C198B /* console.swift in Sources */,
+				6F2E9BA12592CAA500BE553D /* day22-input.swift in Sources */,
+				6F7E95E3257CF7430038D8AC /* day07-input.swift in Sources */,
+				6F2B5D8A259408450093835B /* day24.swift in Sources */,
+				6F776928257FC089007C198B /* day09-input.swift in Sources */,
+				6F2E9BAC2592D90100BE553D /* day23.swift in Sources */,
+				6F110704258CFFFF00471F82 /* day19-input.swift in Sources */,
+				6F2E9BA92592D8C800BE553D /* day23-input.swift in Sources */,
+				6F2E9BA52592CAC700BE553D /* day22.swift in Sources */,
+				6FC99D3E2576820300864BA2 /* challenge.swift in Sources */,
+				6F76859C25839EED004D60D0 /* day12-input.swift in Sources */,
+				6F0EFA5E2587999C00CA5AEA /* day14-input.swift in Sources */,
+				6FA705B8257916D100C82EBE /* day04.swift in Sources */,
+				6F0EFA61258799D200CA5AEA /* day14.swift in Sources */,
+				6F0B0C5E258BDF2B0085DB99 /* day18-input.swift in Sources */,
+				6F1E0C00257A63E40028B663 /* day03-input.swift in Sources */,
+				6F78E43B257E6DC9009A39BD /* day08-input.swift in Sources */,
+				6FEF66FC2594E6F000BAF5D0 /* day25-input.swift in Sources */,
+				6F110707258D002000471F82 /* day19.swift in Sources */,
+				6FC64E862582BD670027FD04 /* day11-input.swift in Sources */,
+				6F0EFA662587EBD200CA5AEA /* day15-input.swift in Sources */,
+				6F9EA7142585161F00317256 /* day13-input.swift in Sources */,
+				6F1E0C08257A6BC40028B663 /* day05.swift in Sources */,
+				6FDB3273257BAE26002EBAE3 /* day06-input.swift in Sources */,
+				6F48BF3A2590D381003B7E74 /* day21-input.swift in Sources */,
+				6F77692B257FC0A8007C198B /* day09.swift in Sources */,
+				6F1E0BFC257A637D0028B663 /* day02-input.swift in Sources */,
+				6F33007E258E38690085B83A /* day20-input.swift in Sources */,
+				6F3C609B2577C4D000227463 /* day03.swift in Sources */,
+				6FB457832589A2ED00E01308 /* day16.swift in Sources */,
+				6F2C98D425817C1100FE93EF /* day10.swift in Sources */,
+				6F2C98D125817BE800FE93EF /* day10-input.swift in Sources */,
+				6FFC77FD258B0187004285E8 /* day17-input.swift in Sources */,
+				6F110700258CC7F900471F82 /* binary tree.swift in Sources */,
+				6FB457802589A2C600E01308 /* day16-input.swift in Sources */,
+				6F1E0C05257A6B930028B663 /* day05-input.swift in Sources */,
+				6F0EFA692587EC0000CA5AEA /* day15.swift in Sources */,
+				6F7E95E6257CF7540038D8AC /* day07.swift in Sources */,
+				6FEF66FF2594E71A00BAF5D0 /* day25.swift in Sources */,
+				6F2B5D87259408280093835B /* day24-input.swift in Sources */,
+				6F0B0C61258BDF560085DB99 /* day18.swift in Sources */,
+				6FDB3276257BAE57002EBAE3 /* day06.swift in Sources */,
+				6FC64E892582BD710027FD04 /* day11.swift in Sources */,
+				6F78E43E257E6DE8009A39BD /* day08.swift in Sources */,
+				6F48BF3D2590D39F003B7E74 /* day21.swift in Sources */,
+				6F76859F25839F17004D60D0 /* day12.swift in Sources */,
+				6F1E0BF5257A58BB0028B663 /* day04-input.swift in Sources */,
+				6FD991CD25771E84001D730C /* day02.swift in Sources */,
+				6FFC7800258B01B7004285E8 /* day17.swift in Sources */,
+				6F9EA7172585164200317256 /* day13.swift in Sources */,
+				6FC99D3B2576793300864BA2 /* day01.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6FC99D34257678F400864BA2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6FC99D35257678F400864BA2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		6FC99D37257678F400864BA2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6FC99D38257678F400864BA2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6FC99D2A257678F400864BA2 /* Build configuration list for PBXProject "advent-of-code-2020" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6FC99D34257678F400864BA2 /* Debug */,
+				6FC99D35257678F400864BA2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6FC99D36257678F400864BA2 /* Build configuration list for PBXNativeTarget "advent-of-code-2020" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6FC99D37257678F400864BA2 /* Debug */,
+				6FC99D38257678F400864BA2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6FC99D27257678F400864BA2 /* Project object */;
+}
