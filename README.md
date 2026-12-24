@@ -8,19 +8,19 @@ My solutions to [Advent of Code](https://adventofcode.com), from 2015 on, gather
 |---|---|---|---|
 | 2015 | Perl | 1 to 25 | `2015/perl` |
 | 2015 | Java | 1 to 19 | `2015/java` |
-| 2016 | Perl | 1 to 10, 12 | `2016/perl` |
+| 2016 | Perl | 1 to 10, 12, 15 (part 1) | `2016/perl` |
 | 2016 | Swift | 11, 13 to 16 | `2016/swift` |
-| 2016 | Go | (a start) | `2016/go` |
+| 2016 | Go | 14 | `2016/go` |
 | 2017 | Perl | 1 to 20, 22 to 25 | `2017/perl` |
 | 2018 | Perl | 1 to 22 | `2018/perl` |
-| 2018 | Go | 16 | `2018/go` |
+| 2018 | Go | 16, 19, 21 | `2018/go` |
 | 2018 | Swift | 16, 19, 21 (the device puzzles) | `2018/swift` |
 | 2018 | Commodore 64 BASIC | 1 | `2018/c64-basic` |
 | 2019 | Swift | 2 to 15, 25, with the Intcode computer | `2019/swift` |
 | 2020 | Swift | 1 to 25 | `2020/swift` |
 | 2021 | Go | 1 to 25 | `2021/go` |
-| 2022 | Swift | 1 to 17 | `2022/swift` |
-| 2023 | Dart | 1 to 17 | `2023/dart` |
+| 2022 | Swift | 1 to 18, 21, 22, 25 (19, 20, and 23 started) | `2022/swift` |
+| 2023 | Dart | 1 to 17, 18 (started) | `2023/dart` |
 | 2024 | Java | 1 to 9 (and 2015 days 1 and 2) | `2024/java` |
 
 Shared Perl files (the day template, README, and license from the original Perl repository) are in `perl/`.
