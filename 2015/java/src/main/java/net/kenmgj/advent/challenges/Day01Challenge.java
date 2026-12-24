@@ -5,7 +5,7 @@ import org.slf4j.LoggerFactory;
 
 public class Day01Challenge extends AbstractChallenge {
 
-	private Logger logger = LoggerFactory.getLogger(Day01Challenge.class);
+	private final Logger logger = LoggerFactory.getLogger(Day01Challenge.class);
 
 	@Override
 	protected int executeChallenge1(String line) {
