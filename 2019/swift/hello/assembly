@@ -1,0 +1,107 @@
+
+1 ADD a, b, c
+2 MUL a, b, c
+3 IN a
+4 OUT a
+5 JT a, b
+6 JF a, b
+7 LT a, b, c
+8 EQ a, b, c
+9 BASE a
+99 HALTH
+
+1,9,10,3,2,3,11,0,99,30,40,50
+
+ADD [9],[10],[3]
+MUL [3],[11],[0]
+HLT
+
+.DATA
+	30,40,50
+
+
+			// add
+			case 1:
+				let val = readMemory(ptr: ptr+1, mode: mode1) + readMemory(ptr: ptr+2, mode: mode2)
+				writeMemory(ptr: ptr+3, val: val, mode: mode3)
+				ptr += 4
+				
+			// multiply
+			case 2:
+				let val = readMemory(ptr: ptr+1, mode: mode1) * readMemory(ptr: ptr+2, mode: mode2)
+				writeMemory(ptr: ptr+3, val: val, mode: mode3)
+				ptr += 4
+
+			// input
+			case 3:
+				
+				var line: String?
+				
+				if let i = inputLines {
+					if i.lines.isEmpty {
+						SLEEP = true
+						break
+					}
+					line = i.lines.remove(at: 0)
+				} else {
+					print("? ", terminator: " ")
+					line = readLine()
+				}
+
+				if let i = Int(line!) {
+					writeMemory(ptr: ptr+1, val: i, mode: mode1)
+				}
+				ptr += 2
+
+			// output
+			case 4:
+				
+				let line = readMemory(ptr: ptr+1, mode: mode1)
+				
+				if let o = outputLines {
+					o.lines.append(String(line))
+				} else {
+					print(line)
+				}
+				ptr += 2
+
+			// jmp if true
+			case 5:
+				let val = readMemory(ptr: ptr+1, mode: mode1)
+				if val != 0 {
+					ptr = readMemory(ptr: ptr+2, mode: mode2)
+				} else {
+					ptr += 3
+				}
+
+			// jmp if false
+			case 6:
+				let val = readMemory(ptr: ptr+1, mode: mode1)
+				if val == 0 {
+					ptr = readMemory(ptr: ptr+2, mode: mode2)
+				} else {
+					ptr += 3
+				}
+
+			// less than
+			case 7:
+				let lt = readMemory(ptr: ptr+1, mode: mode1) < readMemory(ptr: ptr+2, mode: mode2)
+				writeMemory(ptr: ptr+3, val: lt ? 1 : 0, mode: mode3)
+				ptr += 4
+
+			// equals
+			case 8:
+				let eq = readMemory(ptr: ptr+1, mode: mode1) == readMemory(ptr: ptr+2, mode: mode2)
+				writeMemory(ptr: ptr+3, val: eq ? 1 : 0, mode: mode3)
+				ptr += 4
+
+			// adjust relative base
+			case 9:
+				let val = readMemory(ptr: ptr+1, mode: mode1)
+				relativeBase += val
+				ptr += 2
+	
+			// halt
+			case 99:
+				HALT = true
+
