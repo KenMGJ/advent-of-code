@@ -12,3 +12,9 @@
 # Editors and build output
 xcuserdata/
 .DS_Store
+
+# C64 disk images hold puzzle inputs; the BASIC listings beside them are committed.
+*.d64
+
+# Build output
+a.out
